@@ -55,8 +55,11 @@ Hoje busco minha oportunidade para atuar como Desenvolvedor Backend Java, contri
 </div>
 
 <br/>
+
 <div align="center">
+  
 <h2> Principais Repositórios </h2>
+
 </div>
 
 ### CRM Kanban Renovo OS
@@ -70,7 +73,9 @@ Desenvolvi este CRM Kanban (drag and drop) para centralizar e organizar a prospe
 Usei IA como copiloto para acelerar o front-end, dirigindo a arquitetura e revisando o código manualmente.
 
 <div align="center">
+  
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=deveduardomello&repo=deveduardomello%2FcrmRenovoOS&description_lines_count=2&disable_animations=false&theme=calm)](https://github.com/deveduardomello/crmRenovoOS)
+
 </div>
 
 ### iFome
