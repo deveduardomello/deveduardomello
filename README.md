@@ -71,21 +71,13 @@ Desenvolvi este CRM Kanban (drag and drop) para centralizar e organizar a prospe
 • ZimaOS & Docker: deploy em servidor self-hosted para operação contínua em container Docker a custo zero.
 
 Usei IA como copiloto para acelerar o front-end, dirigindo a arquitetura e revisando o código manualmente.
-
-<div align="center">
   
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=deveduardomello&repo=deveduardomello%2FcrmRenovoOS&description_lines_count=2&disable_animations=false&theme=calm)](https://github.com/deveduardomello/crmRenovoOS)
-
-</div>
 
 ### iFome
 Sistema inspirado no **Ifood**, desenvolvimento dos protótipos de tela em HTML, CSS e Javascript. Backend criado em Java com Spring boot como framewwork para potencializar o desenvolvimento, segurança feita com a utilização de token JWT. Após a conclusão do Backend, o Frontend foi recriado utilizando um framework chamado thymeleaf.
 
-<div align="center">
-
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=deveduardomello&repo=deveduardomello%2FiFome&description_lines_count=2&disable_animations=false&theme=calm)](https://github.com/deveduardomello/iQueFome)
-
-</div>
 
 <br/>
 <div align="center">
